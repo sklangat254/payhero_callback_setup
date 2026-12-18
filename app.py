@@ -14,7 +14,7 @@ CORS(app)
 # --- PayHero (collections / STK push) ---
 BASE = "https://backend.payhero.co.ke/api/v2"
 AUTH = os.environ.get("PAYHERO_AUTH_TOKEN", "")          # MOVE the token out of the code: set this in Render
-CHANNEL_ID = int(os.environ.get("PAYHERO_CHANNEL_ID", "5245"))
+CHANNEL_ID = int(os.environ.get("PAYHERO_CHANNEL_ID", "10752"))
 
 # --- your own key for the app (still shipped in the APK, so it is NOT a strong secret) ---
 API_KEY = os.environ.get("BACKEND_API_KEY", "")
